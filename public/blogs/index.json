@@ -1,5 +1,21 @@
 [
   {
+    "slug": "20261123-ai-weekly-news",
+    "title": "AI领域一周重要新闻速览（2026.11.16-11.23）",
+    "tags": [
+      "AI",
+      "新闻",
+      "周报",
+      "大模型",
+      "智能体"
+    ],
+    "date": "2026-11-23T10:36",
+    "summary": "汇总本周AI领域20条重要新闻，涵盖OpenAI发布GPT-6.2 Astra/Sol、Google发布Gemini 4 Neon、阿里Qwen4-Max、腾讯混元Hy4全量开源、微软MAI Image 2.7等大模型密集发布，英伟达单季营收首破千亿美元、加码先进封装与基板扩产、美国BIS将芯片管制延伸至远程算力访问等芯片动态，Gemini 4 Neon网络安全版、纽约州AI安全执法部门ASSET、微软AI透明度倡议、信通院AI安全评测框架等安全与治理动向，微软Copilot Autopilot、苹果通用AI代理、蚂蚁灵光生态扩容、豆包SeedRealtime等智能体落地，香港AI风险治理工作组等监管动向，以及Anthropic上市募资1048亿美元、OpenAI首款AI硬件、DeepSeek收紧限制等科技巨头动态",
+    "cover": "https://cdn.magicalapk.com/square/10e163c4-2c6b-43c1-a49b-760abf97a113.jpg",
+    "hidden": false,
+    "category": "总结"
+  },
+  {
     "slug": "20261116-ai-weekly-news",
     "title": "AI领域一周重要新闻速览（2026.11.09-11.16）",
     "tags": [
