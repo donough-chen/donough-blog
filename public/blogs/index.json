@@ -1,5 +1,21 @@
 [
   {
+    "slug": "20261207-ai-weekly-news",
+    "title": "AI领域一周重要新闻速览（2026.11.30-12.07）",
+    "tags": [
+      "AI",
+      "新闻",
+      "周报",
+      "大模型",
+      "智能体"
+    ],
+    "date": "2026-12-07T10:46",
+    "summary": "汇总本周AI领域20条重要新闻，涵盖阶跃星辰Step 5、阿里Qwen4-35B-A3B、MiniMax M4（2.74万亿参数）、智谱GLM-5.4、中国电信星辰Xing4.1-Preview、面壁智能MiniCPM5、谷歌MedGemma 2与阿里百慕大科研大模型等大模型动态，英伟达联手SpaceX推出Vera Rubin NVL72太空计算平台、与Cerebras异构推理合作并开源Nemotron 4 Super、亚马逊Trainium3SR/Trainium4等芯片动态，Anthropic因AI安全推迟下一代模型预训练、OpenAI呼吁为超级智能设能力上限、DeepSeek发布AI风险管理政策、白宫超级智能工作组要求落实安全监督等安全动向，欧盟AI法案两项规定生效、公安部网安局生成式AI安全检查等监管动向，Cognition超30亿美元融资、豆包工作AI同事、智元机器人估值超600亿、地平线具身基模三连发、Meta Muse Charm在美开售等智能体与科技巨头动态",
+    "cover": "https://cdn.magicalapk.com/square/10e163c4-2c6b-43c1-a49b-760abf97a113.jpg",
+    "hidden": false,
+    "category": "总结"
+  },
+  {
     "slug": "20261130-ai-weekly-news",
     "title": "AI领域一周重要新闻速览（2026.11.23-11.30）",
     "tags": [
