@@ -1,5 +1,21 @@
 [
   {
+    "slug": "20261214-ai-weekly-news",
+    "title": "AI领域一周重要新闻速览（2026.12.07-12.14）",
+    "tags": [
+      "AI",
+      "新闻",
+      "周报",
+      "大模型",
+      "智能体"
+    ],
+    "date": "2026-12-14T10:49",
+    "summary": "汇总本周AI领域20条重要新闻，涵盖OpenAI发布GPT-6.3 Astra、谷歌Gemini 4 Neon、阿里Qwen4-35B-A3B开源登顶Hugging Face、MiniMax M4与亚马逊Ergo同日开源、阿里HappyWan视频大模型、谷歌AlphaFold Kinome与Gemini Robotics 2.5等大模型动态，博通上调AI收入指引至1250亿美元、英伟达对海外云商推行以租代售、Nemotron-Cascade获NeurIPS最佳论文等芯片动态，比尔·盖茨警告AI助推网络攻击、英国AI安全研究所警告模型解题不展示过程、MiniMax限制M4安全能力等安全动向，英伟达微软OpenAI与Notion组建可互操作上下文联盟、谷歌企业版Gemini智能体上线、OpenAI与马自达16个智能体协同设计汽车、马斯克预测智能体Token消耗达人类1000倍等智能体动态，英国CMA调查Meta、欧盟拟立法禁止AI自行解雇员工等监管动向，以及字节跳动组织调整聚焦大模型等科技巨头动态",
+    "cover": "https://cdn.magicalapk.com/square/10e163c4-2c6b-43c1-a49b-760abf97a113.jpg",
+    "hidden": false,
+    "category": "总结"
+  },
+  {
     "slug": "20261207-ai-weekly-news",
     "title": "AI领域一周重要新闻速览（2026.11.30-12.07）",
     "tags": [
