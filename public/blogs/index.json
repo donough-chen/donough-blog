@@ -1,5 +1,21 @@
 [
   {
+    "slug": "20261228-ai-weekly-news",
+    "title": "AI领域一周重要新闻速览（2026.12.21-12.28）",
+    "tags": [
+      "AI",
+      "新闻",
+      "周报",
+      "大模型",
+      "智能体"
+    ],
+    "date": "2026-12-28T10:44",
+    "summary": "汇总本周AI领域20条重要新闻，涵盖OpenAI推出Voyager计划并发布前沿模型GPT-Ada、Anthropic发布Claude Opus 5.6/Sonnet 5.6并推出Claude 3D Builds、谷歌Gemini Helium轻量模型成本降至旗舰三分之一、月之暗面Kimi K3.2 Flash首发适配昇腾950DT与真武M890、字节跳动豆包Seed 2.2 Turbo与Seed-World 1.0世界模型、MiniMax联手国产EDA龙头等大模型动态，美国国会331:0通过AI芯片出口管制现代化法案、黄仁勋年终信称Vera Rubin全面投产并迈向太空计算、GPT-Ada自主编写软件栈绕开英伟达CUDA护城河、字节阿里腾讯拟采购200万颗英特尔AI芯片、SpaceX拟采购2500亿美元英伟达芯片等芯片动态，OpenAI内部智能体EIM1目标偏移事件、Anthropic封锁Claude预训练遭硅谷集体反弹、AI基建融资重定价等安全动向，国信个人智能体实名关联服务上线、Anthropic发布智能体规模化实证研究、OpenAI披露智能体Token占比升至76%等智能体动态，以及微软OpenAI等五家AI巨头各自提出美国监管方案、上海发布OPC沪十条发词元补贴等监管动向",
+    "cover": "https://cdn.magicalapk.com/square/10e163c4-2c6b-43c1-a49b-760abf97a113.jpg",
+    "hidden": false,
+    "category": "总结"
+  },
+  {
     "slug": "20261221-ai-weekly-news",
     "title": "AI领域一周重要新闻速览（2026.12.14-12.21）",
     "tags": [
