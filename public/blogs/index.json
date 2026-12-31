@@ -1,5 +1,19 @@
 [
   {
+    "slug": "robot-systems-engineer-study-materials",
+    "title": "机器人系统工程师技能学习资料汇总",
+    "tags": [
+      "学习",
+      "机器人",
+      "具身智能"
+    ],
+    "date": "2026-12-31T14:10",
+    "summary": "适用对象：具备一定 Linux / Python 基础，正在向「机器人系统集成 / 现场调试 / 部署运维」方向进阶的工程师（含嵌入式、上位机、测试、售后转岗）。  \n覆盖范围：你给出的 5 个能力域（操作系统与工程基础、机器人软件栈、硬件与电气、部署与性能优化、运维体系与规范）。  ",
+    "cover": "/blogs/robot-systems-engineer-study-materials/a03cd0662d44f57f.png",
+    "hidden": false,
+    "category": "总结"
+  },
+  {
     "slug": "20261228-ai-weekly-news",
     "title": "AI领域一周重要新闻速览（2026.12.21-12.28）",
     "tags": [
